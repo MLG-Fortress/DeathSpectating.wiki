@@ -46,8 +46,11 @@ commandWhitelist:
 - info
 - report
 messages:
-  spectating: '&cYou died! Respawning in {0} seconds.' # Printed to player when they "die." {0} is the respawnTimeInSeconds value
-  deniedCommand: '&cYou are not allowed to use that command while death spectating.' # Printed to player when they try to use a command not on the commandWhitelist
+  # Printed to player when they "die." {0} is the respawnTimeInSeconds value
+  spectating: '&cYou died! Respawning in {0} seconds.'
+
+  # Printed to player when they try to use a command not on the commandWhitelist
+  deniedCommand: '&cYou are not allowed to use that command while death spectating.' 
 ```
 
 To remove a message, make it an empty string with _two single quotes_ (not double quotes), like so:
