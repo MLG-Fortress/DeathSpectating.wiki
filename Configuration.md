@@ -54,6 +54,6 @@ messages:
 ```
 
 To remove a message, make it an empty string with _two single quotes_ (not double quotes), like so:
-```
+```yml
   spectating: ''
 ```
