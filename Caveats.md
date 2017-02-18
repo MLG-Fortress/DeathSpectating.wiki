@@ -13,6 +13,12 @@ Here's the obvious:
 
 Include `Player#hasMetadata("DEAD")` when checking if a player is death spectating or not (and supposed to be effectively "dead"). You can also use `DeathSpectating#isSpectating(Player)` if you're hooking into the plugin.
 
+* `Player#getGameMode() == SPECTATOR` in PlayerDeathEvent
+
+The player's prior gamemode is stored in the `DEAD` metadata. Use `(GameMode)Player#getMetadata("DEAD").get(0).value()` to get this value.
+
+Some reasons why gamemode is set before firing PlayerDeathEvent: a) simplicity of code. If `Player#hasMetaData("DEAD")`, then we know _for sure_ that they are in a spectating mode, and as such have the appropriate spectating attributes (unless otherwise changed by another plugin). b) Immediately setting a player to spectating gamemode ensures they don't accidentally pick up the very items/experience they're supposed to drop.
+
 * Any teleports that fire a PlayerTeleportEvent will be canceled if a player is currently death spectating.
 
 PlayerTeleportEvent is canceled (along with other related events) in [MiscListeners](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/listeners/MiscListeners.java).
