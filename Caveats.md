@@ -12,6 +12,7 @@ Include `Player#hasMetadata("DEAD")` when checking if a player is death spectati
 * Any teleports that fire a PlayerTeleportEvent will be canceled if a player is currently death spectating.
 
 PlayerTeleportEvent is canceled here: https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/listeners/MiscListeners.java
+
 Also, if the killer is a LivingEntity, it will be tracked in the SpectateTask: https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/tasks/SpectateTask.java
 
 If you want to override this, the easiest way is to uncancel the PlayerTeleportEvent (along with a check to see if the player is death spectating, depending on your use case). If you require more functionality than this, open an issue or PR.
