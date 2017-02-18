@@ -1,5 +1,10 @@
 The configuration is minimal to accommodate for general use cases. More fine-tuned configuration may be better suited for an addon.
 
+### References:
+- [List of DamageCauses](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)
+
+### Configuration file with notes:
+
 ```yml
 # Respawn time can be a decimal value.
 # Note that your value will be rounded down to the nearest tick (0.05s)
