@@ -13,6 +13,6 @@ Include `Player#hasMetadata("DEAD")` when checking if a player is death spectati
 
 PlayerTeleportEvent is canceled (along with other related events) in [MiscListeners](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/listeners/MiscListeners.java).
 
-Also, if the killer is a LivingEntity, it will be tracked in the [SpectateTask](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/tasks/SpectateTask.java). You can disable this by setting the killer to null. You can get the task object when a [DeathSpectatingEvent](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/events/DeathSpectatingEvent.java) is fired (which occurs right before the task is scheduled to run).
+Also, if the killer is an entity, it will be tracked in the [SpectateTask](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/tasks/SpectateTask.java). You can disable this by setting the killer to null. You can get the task object when a [DeathSpectatingEvent](https://github.com/MLG-Fortress/DeathSpectating/blob/master/src/main/java/to/us/tf/DeathSpectating/events/DeathSpectatingEvent.java) is fired (which occurs right before the task is scheduled to run).
 
 If you want to override this, the easiest way is to uncancel the PlayerTeleportEvent (along with a check to see if the player is death spectating, depending on your use case). If you require more functionality than this, open an issue or PR.
