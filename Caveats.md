@@ -3,6 +3,10 @@ Since I am essentially "reimplementing" the death and respawning code, there wil
 # For server owners
 The non-vanilla behaviors this plugin causes are documented here, along with a recommendation of how to deal with each: https://github.com/MLG-Fortress/DeathSpectating/issues?q=is%3Aissue+is%3Aopen+label%3A%22Non-vanilla+behavior%22 (Developers are welcome to help resolve/implement these behaviors via PRs or addons!)
 
+- You cannot enter death spectating mode when using Essentials' `/suicide` or `/kill`
+
+Essentials performs Player#setHealth(0), which does not fire a damage event that I can cancel. This means the player is actually killed; so I ignore this case.
+
 # For developers
 Here's the obvious:
 * `Player#isDead()` will always return false (except in cases where DeathSpectating does not handle the death, obviously).
