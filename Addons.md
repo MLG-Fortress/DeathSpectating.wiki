@@ -1,3 +1,3 @@
-Go ahead and add your publicly-available addon to this list!
+- [DeathSpectatingTitles](https://github.com/MLG-Fortress/DeathSpectatingTitles)
 
-(Yes, I know, I will add an addon of mine here when I get time to finish (i.e. start) it!)
+Go ahead and add your publicly-available addon to this list!
