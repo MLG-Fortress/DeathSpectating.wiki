@@ -50,8 +50,19 @@ messages:
   spectating: '&cYou died! Respawning in {0} seconds.'
 
   # Printed to player when they try to use a command not on the commandWhitelist
-  deniedCommand: '&cYou are not allowed to use that command while death spectating.' 
+  deniedCommand: '&cYou are not allowed to use that command while death spectating.'
 
+# Printed to player as a title/subtitle message when they "die."
+# {0} is the respawnTimeInSeconds value
+# {1} is the "score." As far as I'm aware, the "score" is Player#getTotalExperience. If I'm wrong, either let me know or PR the correct solution please, thank you!
+titleMessages:
+  titles:
+  - '&cYou died!'
+  - '&cGame over!'
+  subtitles:
+  - Respawning in {0}
+  - 'Score: &e{1}'
+  - 'Score: &e{1}&f, Respawning in {0}'
 ```
 
 To remove a message, make it an empty string with _two single quotes_ (not double quotes), like so:
