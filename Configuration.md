@@ -8,7 +8,7 @@ The configuration is minimal to accommodate for general use cases. More fine-tun
 ```yml
 # Respawn time can be a decimal value.
 # Note that your value will be rounded down to the nearest tick (0.05s)
-respawnTimeInSeconds: 6
+respawnTimeInSeconds: 8
 
 # Requires players to have the deathspectating.spectate permission to be put in death spectating mode
 usePermissionForSpectating: false
@@ -51,6 +51,7 @@ messages:
 
   # Printed to player when they try to use a command not on the commandWhitelist
   deniedCommand: '&cYou are not allowed to use that command while death spectating.' 
+
 ```
 
 To remove a message, make it an empty string with _two single quotes_ (not double quotes), like so:
