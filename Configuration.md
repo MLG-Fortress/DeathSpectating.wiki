@@ -69,3 +69,11 @@ To remove a message, make it an empty string with _two single quotes_ (not doubl
 ```yml
   spectating: ''
 ```
+To disable the titleMessages, simply have a single empty string (two single quotes, like above) for each list, like so:
+```yml
+titleMessages:
+  titles:
+  - ''
+  subtitles:
+  - ''
+```
